@@ -161,5 +161,3 @@ The main application is implemented in `main.c` and uses STM32 HAL functions.
 This project was developed as part of the electronics and embedded systems work for a Formula Student vehicle.
 
 The firmware is intended to provide GNSS position and speed information to other vehicle systems through the CAN bus.
-
-**Note:** The current implementation is a development version. CAN data encoding, negative-coordinate handling, NMEA checksum validation and communication reliability should be verified before deployment in a vehicle.
