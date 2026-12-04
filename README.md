@@ -1,0 +1,1 @@
+# stm32-sam-m10q-gnss
