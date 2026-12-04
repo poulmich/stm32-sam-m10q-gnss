@@ -115,9 +115,9 @@ The navigation status is checked to determine whether the position data is valid
 
 Speed is converted from knots to kilometres per hour:
 
-\[
+$$
 V_{\text{km/h}} = V_{\text{knots}} \times 1.852
-\]
+$$
 
 ## Software Structure
 
