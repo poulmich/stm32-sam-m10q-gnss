@@ -81,9 +81,9 @@ The current implementation uses:
 
 The current firmware scales the measurements by \(10^7\) before splitting them into four bytes.
 
-\[
+$$
 \text{Encoded Value} = \text{Measurement} \times 10^7
-\]
+$$
 
 The four bytes are transmitted most-significant byte first.
 
