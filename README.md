@@ -2,7 +2,7 @@
 
 An STM32-based GNSS interface for the **u-blox SAM-M10Q** module, developed for a Formula Student vehicle.
 
-The firmware receives NMEA sentences over UART, extracts GNSS position and velocity data, converts the measurements into usable engineering units, and transmits them to the vehicle's CAN network.
+The firmware receives NMEA sentences over UART, extracts GNSS position and velocity data, and transmits them to the vehicle's CAN bus.
 
 ## Features
 
